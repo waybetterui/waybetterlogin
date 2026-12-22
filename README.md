@@ -16,7 +16,7 @@ Install directly from GitHub:
 npx skills add waybetterui/waybetterlogin
 ```
 
-For manual workspace installation, copy this directory into `.agents/skills/auth-flows/` in your project (or `~/.gemini/config/skills/auth-flows/` globally).
+For manual installation, copy this directory into `.agents/skills/auth-flows/` in your project.
 
 Read the complete skill in [SKILL.md](SKILL.md).
 
